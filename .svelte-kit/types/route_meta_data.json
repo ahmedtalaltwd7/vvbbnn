@@ -1,0 +1,20 @@
+{
+	"/": [],
+	"/api/delete-submission": [
+		"src/routes/api/delete-submission/+server.js"
+	],
+	"/api/get-submissions": [
+		"src/routes/api/get-submissions/+server.js"
+	],
+	"/api/login": [
+		"src/routes/api/login/+server.js"
+	],
+	"/api/submit-form": [
+		"src/routes/api/submit-form/+server.js"
+	],
+	"/api/update-submission": [
+		"src/routes/api/update-submission/+server.js"
+	],
+	"/data": [],
+	"/form": []
+}
